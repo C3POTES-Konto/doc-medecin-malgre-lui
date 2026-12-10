@@ -1,0 +1,137 @@
+# Doc ? Médecin malgré lui — contenu complet du site
+
+> Jeu mobile Android en français (2026) : Martin, un mécanicien pris pour le nouveau médecin de Valcombe, un village de montagne, soigne les habitants avec l'aide secrète d'Odile, la pharmacienne. Jeu de médecin et d'enquête, sans publicité, sans achat intégré, sans collecte de données, jouable hors ligne. Un seul achat sur Google Play (0,99 €). Un jeu, pas un outil médical.
+
+Ce fichier reprend en texte tout le contenu du site https://c3potes-konto.github.io/doc-medecin-malgre-lui/ (mis à jour le 10 décembre 2026). Le résumé court est dans https://c3potes-konto.github.io/doc-medecin-malgre-lui/llms.txt.
+
+Avertissement : Doc ? est un jeu. Il simplifie beaucoup, ne diagnostique et ne soigne personne, et ne remplace pas l'avis d'un médecin ou d'un pharmacien. En cas d'urgence, appeler le 15 ou le 112 (le 114 par SMS pour qui ne peut pas parler ou entendre).
+
+## Fiche du jeu
+
+- Nom complet : Doc ? Médecin malgré lui (nom court : Doc ?)
+- Genre : jeu de médecin, de diagnostic et d'enquête, avec une histoire drôle et tendre
+- Plateforme : Android, téléphones et tablettes. Pas de version iPhone pour l'instant.
+- Langue : français uniquement. Vendu dans les pays francophones.
+- Prix : 0,99 €, payé une fois sur Google Play. Aucune publicité, aucun achat intégré, aucun compte à créer.
+- Hors ligne : oui, entièrement, une fois installé.
+- Données : aucune donnée collectée ; la partie reste sur le téléphone.
+- Durée : une journée au cabinet dure de 5 à 10 minutes ; l'histoire se déroule en quatre chapitres.
+- Public : 13 ans et plus. Trois niveaux de difficulté : Débutant (avec indices), Intermédiaire, Expert.
+- Auteur : un développeur indépendant. Contact : wtffilosophie@gmail.com
+- Google Play : https://play.google.com/store/apps/details?id=fr.valcombe.doc
+
+## L'histoire
+
+Valcombe, un village de montagne, attend un médecin depuis trois ans. Le lundi où le Docteur Martin doit enfin arriver, un autre Martin monte au village : il est mécanicien et vient travailler au garage. Sous la banderole « Bienvenue Docteur Martin ! », la fanfare joue déjà et la maire pleure de joie.
+
+Le soir même, il avoue tout. Il a fait cinq ans de médecine avant d'arrêter, faute d'argent. Le village le supplie de rester, et Odile, la pharmacienne d'en face, pose ses conditions : il ne fait rien sans elle, et il appelle le 15 dès que c'est grave. L'histoire va du premier lundi jusqu'à l'arrivée du vrai Docteur Martin, au fil des saisons.
+
+## Comment on joue
+
+Chaque patient arrive avec ses symptômes et son caractère. Pour Martin, le cœur est une pompe et la fièvre un voyant allumé sur le tableau de bord : elle signale la panne sans être la panne.
+
+1. Interroger : depuis quand, où ça fait mal, les allergies. Chaque question prend quelques minutes de la journée.
+2. Examiner du bout du doigt : le thermomètre, le stéthoscope sur les poumons, la lampe dans la gorge, la main sur le ventre.
+3. Trancher : rhume ou grippe, entorse ou fracture, et parfois une vraie urgence où il faut appeler le 15 sans attendre.
+4. Soigner : le bon remède est dans l'armoire, ou il n'en faut pas. Le bilan montre la route idéale et explique chaque erreur.
+
+Ce qui attend le joueur : une histoire en quatre chapitres ; un carnet de 35 maladies avec trois étoiles par patient et, au bout, une surprise de la maire ; une maison de santé dès le chapitre 2, avec une infirmière dont on regarde la journée en accéléré le soir ; du matériel chez Odile et des objets de collection chez Louis le brocanteur (un perroquet, une chouette, un poisson rouge…) ; des journées de 5 à 10 minutes, jouables d'une main.
+
+## Les habitants de Valcombe
+
+Page : https://c3potes-konto.github.io/doc-medecin-malgre-lui/habitants.html
+
+À Valcombe, tout le monde sait que le docteur est mécanicien, et personne ne lui en veut. On continue de l'appeler « Docteur », et la banderole est toujours accrochée sur la place.
+
+- Martin, mécanicien pris pour le nouveau médecin. Il montait à Valcombe pour travailler au garage et s'est retrouvé sous une banderole à son nom. Il a fait cinq ans de médecine avant d'arrêter faute d'argent, mais il pense toujours en garagiste : pour lui, le cœur est une pompe et les reins sont un filtre.
+- Odile, la pharmacienne, juste en face. Elle tient la pharmacie du village depuis trente ans et a compris la vérité en voyant le cambouis sous les ongles de Martin. Elle n'a pas le droit de poser un diagnostic, alors elle conseille Martin et lui trouve le matériel. Ses post-it sont signés « — O. ». Elle le vouvoie, même quand ils sont seuls.
+- La maire. Elle inaugure tout ce qui se présente (mardi dernier, c'était un banc). Réplique : « MÉCANICIEN ? Mais j'ai fait imprimer une BANDEROLE ! »
+- Mamie Lucienne. Championne de belote quatre années de suite (ses adversaires réclament un recomptage) ; elle a déjà pris rendez-vous pour le 12 juin de l'année prochaine.
+- Kévin, 16 ans. Il descend les pentes en VTT beaucoup trop vite, construit des tremplins derrière l'école et répète que « c'est rien ».
+- Raymond, le berger. Il ne descend de l'alpage que lorsque c'est sérieux et ne dit jamais plus de trois mots à la fois.
+- Gaspard Furet, journaliste à Valcombe Info. Il a toujours une nouvelle de retard ; ses titres arrivent chaque matin avec le briefing.
+- Le facteur. Il connaît les nouvelles avant tout le monde, perd régulièrement quelque chose, et dit qu'il « monte en grade » depuis qu'il descend les tubes au labo.
+- Les patients de passage. Chacun a son caractère, du blagueur au dramatique, et décrit ses symptômes à sa façon. Certains reviennent.
+- L'équipe de la maison de santé (à partir du chapitre 2). Quatre candidats infirmiers se présentent quand Martin ne suffit plus.
+- Louis, le brocanteur, 74 ans. Sa brocante est dans la grange de son père, derrière l'église ; on y trouve de quoi décorer le cabinet : Diesel le perroquet, Bougie la chouette, Bubulle le poisson rouge, Gaston le squelette.
+- Étienne, le vrai Docteur Martin. Urgentiste, retenu aux urgences de la vallée ; rien ne l'affole dans une urgence. On entend parler de lui bien avant de le rencontrer.
+
+## Guide du joueur
+
+Page : https://c3potes-konto.github.io/doc-medecin-malgre-lui/guide.html (un guide de jeu, pas un cours de médecine)
+
+### La journée au cabinet
+Chaque journée commence par un briefing : consultations prévues, météo, post-it d'Odile. La salle d'attente se remplit et le joueur choisit qui passe. Chaque patient a une jauge de patience ; s'il attend trop, il repart sans être vu. Une urgence n'attend presque pas. Une journée est réussie quand la plupart des patients repartent bien soignés, et il en faut plusieurs pour ouvrir le chapitre suivant.
+
+### Interroger
+Les questions (« Depuis quand ? », « Où avez-vous mal ? »…) prennent quelques minutes chacune. Les allergies et les antécédents comptent au moment de l'ordonnance : une allergie, un asthme ou une grossesse peut interdire un médicament, et un médicament interdit compte comme un danger dans le bilan. Avec un enfant, c'est le parent qui répond.
+
+### Examiner
+D'abord à mains nues, puis avec le matériel trouvé par Odile au fil des chapitres, du thermomètre jusqu'à l'échographe. Au stéthoscope, on écoute les deux côtés de la poitrine. Certains examens partent au labo de la vallée (prise de sang) : le patient revient le lendemain avec ses résultats, que le joueur lit lui-même. Un résultat mal lu coûte l'étoile Flair.
+
+### Trancher et soigner
+On choisit le diagnostic dans une liste ; au niveau Débutant, Martin montre les pistes encore possibles. Certains diagnostics demandent un résultat avant de conclure (par exemple le test d'angine). On soigne avec l'armoire du cabinet, rangée par rayons ; un antibiotique ne sert à rien contre un virus. Une cheville qui pourrait être cassée part à la radio, et une urgence se règle avec le bouton « Appeler le 15 ».
+
+### Les trois étoiles
+Jusqu'à trois étoiles par patient : le bon diagnostic, le bon soin, et l'étoile Flair. L'étoile Flair demande un diagnostic parfait : les bonnes questions et les bons gestes, sans rien de superflu, avec le bon diagnostic et le bon soin. Chaque geste en trop coûte 1 point à mains nues et 2 avec du matériel ; jusqu'à 3 points, c'est pardonné, au-delà on perd 15 % par point. Le bilan compare la route du joueur à la route idéale (étapes clés et pistes à écarter). Face à une urgence, seuls les examens rapides comptent.
+
+Exemple de route idéale, l'entorse de la cheville : regarder la cheville ; appuyer sur les os de la cheville pour chercher une fracture ; demander si le patient peut poser le pied. Pistes écartées : la fracture et la luxation.
+
+### Les niveaux
+- Débutant : Martin souffle des indices, chaque résultat est expliqué, et les patients sont patients.
+- Intermédiaire : les résultats sont expliqués, mais Martin garde ses indices pour lui.
+- Expert : aucune aide, ni indice, ni explication, ni résultat surligné ; le bilan dit tout à la fin.
+On change de niveau à tout moment avec la roue de réglages, en haut de l'écran.
+
+### Le carnet, l'argent et la maison de santé
+Le carnet garde chaque maladie rencontrée avec le meilleur résultat ; quand les 35 maladies ont trois étoiles, la maire réserve une surprise au joueur. Après l'histoire, la partie continue et Odile annonce parfois le matin quelle maladie du carnet va monter au cabinet. Chaque consultation rapporte de l'argent du jeu (jamais de vrai argent), à dépenser chez Odile (« Équiper le cabinet ») et, à partir du chapitre 3, chez Louis (« Décorer le cabinet »). Dès le chapitre 2, une infirmière ou un infirmier rejoint la maison de santé : une fois l'équipe engagée, chaque maladie réussie avec trois étoiles passe en protocole et, dès le lendemain, ces patients sont soignés sans Martin ; face à une urgence, l'équipe appelle le 15. Le soir, on regarde sa journée en accéléré.
+
+### Conseils de Martin
+- Ne pas toucher à tout : un bon diagnostic se fait avec peu de gestes bien choisis.
+- Une fièvre dit qu'il y a une panne, pas laquelle.
+- Un patient très mal en point passe en premier ; penser au 15 avant l'armoire.
+- Demander les allergies avant l'ordonnance, surtout avant un antibiotique.
+
+## Le carnet de Martin : les 35 maladies du jeu
+
+Page : https://c3potes-konto.github.io/doc-medecin-malgre-lui/carnet.html (ces lignes parlent du jeu, pas de la santé du lecteur)
+
+Chapitre 1 (les maladies de tous les jours) : rhume, allergie, gastro-entérite, entorse, petite brûlure, grippe, angine virale, conjonctivite, migraine.
+
+Chapitre 2 (premières urgences, allergies et ordonnance) : angine bactérienne, brûlure de la main (urgence), crise d'asthme, cystite, infarctus (urgence), déshydratation grave (urgence), rhume de l'enfant, angine virale de l'enfant, migraine de la femme enceinte, allergie au chat, fracture de la cheville.
+
+Chapitre 3 (maladies proches à départager, tests rapides) : Covid-19, hypertension, pneumonie, bronchite, sinusite, intoxication alimentaire, sciatique, orgelet.
+
+Chapitre 4 (labo de la vallée et échographe) : infection du rein (labo), appendicite (urgence), anémie par manque de fer (labo), infarctus à forme trompeuse (urgence), colique néphrétique, diabète de type 2 (labo), hypothyroïdie (labo).
+
+## Questions fréquentes
+
+### Qu'est-ce que Doc ? Médecin malgré lui ?
+Un jeu de médecin et d'enquête pour Android, drôle et tendre. Martin, mécanicien, est pris pour le nouveau médecin de Valcombe, un village de montagne. Il interroge les patients, les examine du bout du doigt, cherche le diagnostic et choisit le traitement, avec l'aide secrète d'Odile la pharmacienne.
+
+### Est-ce un outil médical ou un cours de médecine ?
+Non. C'est un jeu : il simplifie beaucoup, ne diagnostique et ne soigne personne, et ne remplace pas l'avis d'un médecin ou d'un pharmacien. Les maladies du jeu s'appuient sur des sources médicales sérieuses, mais pour sa santé, il faut parler à un professionnel. En cas d'urgence, appeler le 15 ou le 112.
+
+### Combien coûte le jeu ? Y a-t-il des publicités ou des achats intégrés ?
+Le jeu se paie une seule fois sur Google Play (0,99 €), et c'est tout : aucune publicité, aucun achat intégré, aucun compte à créer.
+
+### Faut-il une connexion Internet pour jouer ?
+Non. Une fois installé, le jeu se joue entièrement hors ligne.
+
+### Quelles données le jeu collecte-t-il ?
+Aucune. La partie est enregistrée seulement sur le téléphone. Détail : https://c3potes-konto.github.io/doc-medecin-malgre-lui/confidentialite.html
+
+### Sur quels appareils, et en quelle langue ?
+Sur les téléphones et tablettes Android, en français. Il n'y a pas de version iPhone pour l'instant.
+
+### Combien de temps dure une partie ? Pour quel âge ?
+Une journée au cabinet dure de 5 à 10 minutes, et l'histoire se déroule en quatre chapitres. Trois niveaux de difficulté : Débutant, avec des indices, Intermédiaire et Expert. Le jeu s'adresse aux 13 ans et plus.
+
+### Comment avoir l'étoile Flair ?
+Avec un diagnostic parfait : les bonnes questions et les bons gestes, sans rien de superflu, avec le bon diagnostic et le bon soin. Jusqu'à 3 points de gestes en trop sont pardonnés.
+
+### Comment changer le niveau de difficulté ?
+Avec la roue de réglages, en haut de l'écran, à tout moment.
+
+### Qui a fait le jeu ? Comment signaler un problème ?
+Doc ? est fait par un développeur indépendant. Pour une question, un bug ou une idée : wtffilosophie@gmail.com.

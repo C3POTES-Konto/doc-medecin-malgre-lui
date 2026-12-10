@@ -112,10 +112,64 @@ section.alterne { background: var(--mur); }
 .page-texte h2 { font-size: 26px; margin-top: 1.4em; }
 .page-texte li { margin-bottom: .4em; }
 
+/* Pages intérieures : habitants, guide, carnet (10/12/2026) */
+.entete nav a[aria-current="page"] { background: #ffffff26; }
+.bandeau { background: linear-gradient(var(--ciel), #cfe6d6 75%, var(--creme)); padding: 30px 0 34px; }
+.bandeau .sous-titre { font: 600 clamp(19px, 2.4vw, 24px)/1.3 var(--titre); color: var(--terracotta-ombre); margin-bottom: .7em; }
+.bandeau .intro { max-width: 760px; }
+.bandeau .avertissement { max-width: 760px; margin-top: 18px; }
+.fil { font-size: 15px; color: var(--texte-2); margin: 0 0 12px; }
+.fil a { color: var(--texte-2); }
+.texte { max-width: 760px; }
+.texte h3 { margin-top: 1.1em; }
+.lien-suite { display: inline-block; margin-top: 14px; font: 600 18px var(--titre); }
+.sommaire { display: flex; flex-wrap: wrap; gap: 8px; padding: 0; margin: 18px 0 0; list-style: none; }
+.sommaire a { display: inline-block; padding: 5px 12px; border: 2px solid var(--brun); border-radius: 999px; background: var(--carte);
+  font: 600 15px var(--titre); color: var(--brun); text-decoration: none; }
+.sommaire a:hover { background: var(--jaune); }
+.capture { width: min(260px, 70vw); justify-self: center; border: 3px solid var(--brun); border-radius: 20px; box-shadow: 0 6px 0 var(--lambris); }
+
+.personnages { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-top: 24px; }
+.carte .role { font: 600 15px/1.3 var(--titre); color: var(--terracotta-ombre); margin: -.15em 0 .6em; }
+.carte p + p { margin-top: .7em; }
+.replique { margin: 12px 0 0; padding: 2px 0 2px 12px; border-left: 3px solid var(--ambre); font: 400 20px/1.35 var(--main); color: var(--texte); }
+.replique cite { display: block; font-style: normal; font-size: 16px; color: var(--texte-2); }
+
+a.carte { display: block; color: inherit; text-decoration: none; transition: transform .12s, box-shadow .12s; }
+a.carte:hover { transform: translateY(-2px); box-shadow: 0 6px 0 var(--lambris); }
+a.carte .lien-suite { margin-top: 10px; color: var(--terracotta-ombre); }
+
+.exemple { margin: 20px 0 0; padding: 16px 20px; background: var(--carte); border: 2px solid var(--brun); border-radius: 18px; box-shadow: 0 4px 0 var(--lambris); }
+.exemple h3 { font-size: 19px; }
+.exemple ol { margin: 0 0 .6em; padding-left: 1.3em; }
+.exemple p:last-child { margin: 0; }
+.niveaux { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 20px; }
+.astuces { list-style: none; padding: 0; margin: 22px 0 0; display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.astuces li { padding: 14px 18px; background: var(--jaune); border: 2px solid var(--brun); border-radius: 4px 18px 18px 18px;
+  font: 400 21px/1.35 var(--main); box-shadow: 0 4px 0 #e8c98a; }
+.astuces li:nth-child(odd) { transform: rotate(-.8deg); }
+.astuces li:nth-child(even) { transform: rotate(.8deg); }
+
+.chapitres-carnet { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 24px; align-items: start; }
+.chapitres-carnet .carte > p { font-size: 16px; color: var(--texte-2); margin-bottom: .6em; }
+.liste-carnet { list-style: none; padding: 0; margin: 0; }
+.liste-carnet li { padding: 12px 0; border-top: 2px dotted var(--lambris); }
+.liste-carnet h3 { font-size: 19px; margin: 0 0 .3em; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; }
+.liste-carnet p { margin: 0; font-size: 16px; }
+.etiquette { display: inline-block; padding: 3px 9px; border: 2px solid var(--brun); border-radius: 999px; background: var(--jaune);
+  font: 600 13px/1.2 var(--titre); color: var(--brun); }
+.etiquette.urgence { background: var(--terracotta-ombre); color: #fffaf2; }
+.etiquette.labo { background: #dfeedd; }
+.legende { display: flex; flex-wrap: wrap; gap: 8px 18px; padding: 0; margin: 16px 0 0; list-style: none; font-size: 15px; }
+
 @media (max-width: 900px) {
   .accueil .enveloppe, .deux-colonnes { grid-template-columns: 1fr; }
   .etapes { grid-template-columns: repeat(2, 1fr); }
   .cartes { grid-template-columns: 1fr 1fr; }
+  .niveaux, .chapitres-carnet { grid-template-columns: 1fr; }
+}
+@media (max-width: 700px) {
+  .personnages, .astuces { grid-template-columns: 1fr; }
 }
 @media (max-width: 560px) {
   body { font-size: 16px; }
@@ -126,4 +180,4 @@ section.alterne { background: var(--mur); }
   .etapes img { aspect-ratio: 4 / 5; }
   section { padding: 42px 0; }
 }
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .bouton { transition: none; } .telephone { transform: none; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .bouton, a.carte { transition: none; } .telephone, .astuces li { transform: none !important; } }

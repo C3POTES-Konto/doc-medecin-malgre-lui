@@ -15,6 +15,10 @@
 ## Liens
 
 - [Page du jeu et FAQ](https://c3potes-konto.github.io/doc-medecin-malgre-lui/)
+- [Les habitants de Valcombe](https://c3potes-konto.github.io/doc-medecin-malgre-lui/habitants.html) : les personnages du jeu
+- [Guide du joueur](https://c3potes-konto.github.io/doc-medecin-malgre-lui/guide.html) : les règles, les trois étoiles, l'étoile Flair, les niveaux
+- [Le carnet de Martin](https://c3potes-konto.github.io/doc-medecin-malgre-lui/carnet.html) : les 35 maladies du jeu, chapitre par chapitre
+- [Tout le contenu du site en un seul fichier](https://c3potes-konto.github.io/doc-medecin-malgre-lui/llms-full.txt)
 - [Google Play](https://play.google.com/store/apps/details?id=fr.valcombe.doc)
 - [Politique de confidentialité](https://c3potes-konto.github.io/doc-medecin-malgre-lui/confidentialite.html)
 - Contact : wtffilosophie@gmail.com

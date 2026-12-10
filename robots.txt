@@ -1,4 +1,7 @@
 # Tout le site est ouvert aux moteurs de recherche et aux assistants IA.
+# Attention (10/12/2026) : les robots ne lisent ce fichier qu'à la racine du domaine. Ici, dans
+# /doc-medecin-malgre-lui/, il n'est pas lu (sans robots.txt, tout est autorisé de toute façon) :
+# le plan du site se déclare à la main dans la Google Search Console.
 User-agent: *
 Allow: /
 
